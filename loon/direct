@@ -8,7 +8,7 @@ DOMAIN-SUFFIX,micu.hk
 #阿尔法
 IP-CIDR,110.42.42.172/32
 DOMAIN-KEYWORD,aaa.204cloud.com
-DOMAIN,book.alphatvapp.top
+#DOMAIN,book.alphatvapp.top
 #众筹
 DOMAIN-KEYWORD,pemby
 DOMAIN-KEYWORD,raisemby
